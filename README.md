@@ -1,5 +1,8 @@
 # Erdős Problem 876 (second question): the reciprocal sum of a sum-free sequence can exceed 2.0665
 
+> **Correction, 22 December 2026: superseded.** Puniru (github.com/Puniru01/erdos-876-note, 13 December 2026) proves 2.0666815 < R ≤ 2.1997377 with an explicit sequence. We learned of it after publishing.
+> The bound below is weaker; what remains here is a Lean verification that a set with sum greater than 2.0665 exists.
+
 A set A of positive integers is *sum-free* here if no element is a sum of distinct smaller elements of A. Erdős asked for the maximum R of Σ 1/a over infinite sum-free sets.
 
 **Theorem.** R > 2.0665. An explicit infinite sum-free set has Σ 1/a = 2.066538919….
